@@ -1,0 +1,55 @@
+{
+  "public": {
+    "count": 17
+  },
+  "hidden": {
+    "test_01_values.py": {
+      "category": "Values, refs and display",
+      "weight": 10,
+      "count": 55,
+      "perf": false
+    },
+    "test_02_parser.py": {
+      "category": "Parser and precedence",
+      "weight": 15,
+      "count": 78,
+      "perf": false
+    },
+    "test_03_semantics.py": {
+      "category": "Evaluation semantics",
+      "weight": 15,
+      "count": 29,
+      "perf": false
+    },
+    "test_04_functions.py": {
+      "category": "Functions",
+      "weight": 15,
+      "count": 61,
+      "perf": false
+    },
+    "test_05_dependencies.py": {
+      "category": "Dependencies and cycles",
+      "weight": 15,
+      "count": 22,
+      "perf": false
+    },
+    "test_06_structural.py": {
+      "category": "Row insert/delete rewriting",
+      "weight": 12,
+      "count": 28,
+      "perf": false
+    },
+    "test_07_undo.py": {
+      "category": "Undo, redo, transactions",
+      "weight": 10,
+      "count": 15,
+      "perf": false
+    },
+    "test_08_performance.py": {
+      "category": "Robustness and performance",
+      "weight": 8,
+      "count": 8,
+      "perf": true
+    }
+  }
+}
