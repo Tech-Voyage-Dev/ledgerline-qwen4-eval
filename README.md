@@ -3,7 +3,7 @@
 One long, original coding task (about 10K prompt tokens) that the model must
 solve in a single file, scored by 296 hidden tests across 8 weighted categories.
 The harness talks to any OpenAI-compatible endpoint, so you can point it at your
-Sushi server and run the same thing against other engines for comparison.
+Sushi server and run the same thing against other engines for comparison. Refer to this article, https://techvoyage.dev/article/qwen4-35b-a3b-on-mac-studio-m5-max, for more information.
 
 ## What the task tests
 
